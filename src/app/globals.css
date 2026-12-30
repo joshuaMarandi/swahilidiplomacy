@@ -1,0 +1,653 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Dark styles apply only inside .dark, never from the visitor's system setting. */
+@custom-variant dark (&:is(.dark *));
+
+/* Forest green, heritage gold, warm ivory. These light colours are for the staff
+   area, menus and forms; the public website is dark glass, see .night below. */
+:root {
+  --radius: 0.25rem;
+  --header-height: 4.75rem;
+  --background: #faf3df;
+  --foreground: #23332f;
+  --strong: #143c32;
+  --label: #143c32;
+  --card: #fffaec;
+  --card-foreground: #23332f;
+  --popover: #faf3df;
+  --popover-foreground: #23332f;
+  --primary: #143c32;
+  --primary-hover: #1f5245;
+  --primary-foreground: #faf3df;
+  --secondary: #efe5c8;
+  --secondary-foreground: #143c32;
+  --muted: #efe5c8;
+  --muted-foreground: #465750;
+  --accent: #efe5c8;
+  --accent-foreground: #143c32;
+  --destructive: #9b2c1f;
+  --border: #d9cda6;
+  --input: #5f736c;
+  --ring: #143c32;
+  --gold: #d6ba70;
+}
+
+/* The public website: deep forest green, lit by pools of green and gold light. */
+.night {
+  --background: #0c2b22;
+  --foreground: #f3eedd;
+  --strong: #ffffff;
+  --label: #e4cd8f;
+  --card: #174236;
+  --card-foreground: #f3eedd;
+  --primary: #d6ba70;
+  --primary-hover: #e4cd8f;
+  --primary-foreground: #143c32;
+  --accent: rgb(255 255 255 / 0.09);
+  --accent-foreground: #ffffff;
+  --muted-foreground: #cdd8c8;
+  --destructive: #ffb4a8;
+  --border: rgb(190 230 200 / 0.24);
+  --input: #8fae9f;
+  --ring: #e4cd8f;
+
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Light cards on the dark website: easier to read and fill in. */
+.on-light {
+  --background: #faf3df;
+  --foreground: #23332f;
+  --strong: #143c32;
+  --label: #143c32;
+  --card: #fffaec;
+  --card-foreground: #23332f;
+  --primary: #143c32;
+  --primary-hover: #1f5245;
+  --primary-foreground: #faf3df;
+  --accent: #efe5c8;
+  --accent-foreground: #143c32;
+  --muted-foreground: #465750;
+  --destructive: #9b2c1f;
+  --border: #d9cda6;
+  --input: #5f736c;
+  --ring: #143c32;
+
+  color: var(--foreground);
+}
+
+/* Staff area in the dark: deep green, never black or blue. */
+.dark {
+  color-scheme: dark;
+  --background: #0d2720;
+  --foreground: #f1ead6;
+  --strong: #faf3df;
+  --label: #d6ba70;
+  --card: #143c32;
+  --card-foreground: #f1ead6;
+  --popover: #143c32;
+  --popover-foreground: #f1ead6;
+  --primary: #d6ba70;
+  --primary-hover: #e4cd8f;
+  --primary-foreground: #143c32;
+  --secondary: #245a4c;
+  --secondary-foreground: #faf3df;
+  --muted: #1b4a3e;
+  --muted-foreground: #c9cdb9;
+  --accent: #245a4c;
+  --accent-foreground: #faf3df;
+  --destructive: #f0a497;
+  --border: #35614f;
+  --input: #7d9a8e;
+  --ring: #d6ba70;
+}
+
+/* The staff menu is forest green in both themes. */
+:root {
+  --sidebar: #143c32;
+  --sidebar-foreground: #faf3df;
+  --sidebar-primary: #d6ba70;
+  --sidebar-primary-foreground: #143c32;
+  --sidebar-accent: #245a4c;
+  --sidebar-accent-foreground: #faf3df;
+  --sidebar-border: #3b6b5d;
+  --sidebar-ring: #d6ba70;
+}
+
+@theme inline {
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-strong: var(--strong);
+  --color-label: var(--label);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: 0.875rem;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+}
+
+@utility site-width {
+  width: 100%;
+  max-width: calc(1180px + 4rem);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-padding-top: calc(var(--header-height) + 1rem);
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  /* The colour behind the page when it is pulled past its end. */
+  html:has(.night) {
+    background: #0c2b22;
+  }
+
+  /* The staff area is a tool: smaller, denser text, also in its dialogs. */
+  body:has([data-staff]) {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--strong);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Hero: one screen, with two pools of light behind the tree. */
+  .hero {
+    position: relative;
+    overflow: clip;
+    background:
+      radial-gradient(46% 62% at 74% 46%, rgb(70 175 120 / 0.38), transparent 70%),
+      radial-gradient(70% 90% at 80% 60%, rgb(38 120 86 / 0.42), transparent 72%), var(--background);
+
+    /* The ground melts into the page instead of ending in a line. */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 8rem;
+      pointer-events: none;
+      background: linear-gradient(
+        to top,
+        #0c2b22,
+        rgb(12 43 34 / 0.92) 18%,
+        rgb(12 43 34 / 0.62) 42%,
+        rgb(12 43 34 / 0.24) 70%,
+        rgb(12 43 34 / 0)
+      );
+    }
+
+    & + .lit::before {
+      display: none;
+    }
+  }
+
+  /* A section lit from one side: a hairline on top, dots and a pool of light. */
+  .lit {
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 6%;
+      width: 88%;
+      height: 1px;
+      background: linear-gradient(90deg, rgb(228 205 143 / 0), rgb(228 205 143 / 0.5), rgb(228 205 143 / 0));
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(
+          112deg,
+          transparent 28%,
+          rgb(255 255 255 / 0.06) 44%,
+          rgb(228 205 143 / 0.08) 50%,
+          rgb(255 255 255 / 0.03) 56%,
+          transparent 70%
+        ),
+        radial-gradient(rgb(214 232 190 / 0.22) 1px, transparent 1.5px) 0 0/22px 22px,
+        radial-gradient(
+          52% 70% at var(--glow-x, 50%) 50%,
+          rgb(72 176 122 / 0.42),
+          rgb(38 120 86 / 0.2) 55%,
+          transparent 78%
+        );
+      mask-image: radial-gradient(75% 60% at var(--glow-x, 50%) 50%, #000, transparent 82%);
+    }
+
+    & > * {
+      position: relative;
+      z-index: 1;
+    }
+  }
+
+  /* The light moves left, centre, right as you scroll. */
+  section.lit:nth-of-type(3n + 1) {
+    --glow-x: 22%;
+  }
+
+  section.lit:nth-of-type(3n) {
+    --glow-x: 78%;
+  }
+
+  /* While the 3D tree loads: a soft light breathes behind the picture and a few
+     leaves drift down. Only movement and opacity change, so it stays smooth. */
+  .drift {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    container-type: size;
+    transition:
+      opacity 0.7s ease,
+      visibility 0.7s;
+
+    &[data-done="true"] {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(48% 44% at 52% 38%, rgb(150 220 150 / 0.3), rgb(228 205 143 / 0.1) 55%, transparent 75%);
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    & svg {
+      position: absolute;
+      top: 30%;
+      left: var(--x);
+      width: var(--size);
+      fill: var(--tone);
+      opacity: 0;
+      animation: drift var(--time) linear var(--wait) infinite;
+    }
+  }
+
+  .fade-up {
+    animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  /* Clear glass: a bright corner, a faint streak of light and a shining top edge. */
+  .panel {
+    position: relative;
+    border: 1px solid rgb(205 238 214 / 0.26);
+    border-radius: 14px;
+    background:
+      linear-gradient(
+        118deg,
+        transparent 34%,
+        rgb(255 255 255 / 0.05) 46%,
+        rgb(255 255 255 / 0.015) 54%,
+        transparent 66%
+      ),
+      radial-gradient(90% 70% at 0% 0%, rgb(255 255 255 / 0.15), transparent 70%), rgb(255 255 255 / 0.025);
+    color: var(--card-foreground);
+    -webkit-backdrop-filter: blur(12px) saturate(1.35);
+    backdrop-filter: blur(12px) saturate(1.35);
+    box-shadow:
+      0 22px 50px rgb(3 18 13 / 0.34),
+      inset 0 1px 0 rgb(255 255 255 / 0.3),
+      inset 1px 0 0 rgb(255 255 255 / 0.08);
+
+    &.on-light {
+      background: #faf3df;
+    }
+  }
+
+  /* Statement panel with a gold line along its top edge. */
+  .panel-feature {
+    overflow: hidden;
+    padding: 2rem 1.5rem;
+    font-size: 1.1875rem;
+
+    @media (width >= 48rem) {
+      padding: 40px 38px;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #2f8f66, #9fd6a8 45%, var(--gold));
+    }
+  }
+
+  .panel-link {
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      background-color 0.25s ease,
+      box-shadow 0.25s ease;
+
+    & .card-arrow {
+      opacity: 0.6;
+      transition:
+        transform 0.25s ease,
+        opacity 0.25s ease;
+    }
+
+    &:hover,
+    &:focus-within {
+      transform: translateY(-5px);
+      border-color: rgb(228 205 143 / 0.7);
+      background-color: rgb(255 255 255 / 0.05);
+      box-shadow:
+        0 22px 50px rgb(3 18 13 / 0.4),
+        0 0 34px rgb(90 200 140 / 0.3),
+        inset 0 1px 0 rgb(255 255 255 / 0.4);
+
+      & .card-arrow {
+        opacity: 1;
+        transform: translateX(4px);
+      }
+    }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--label);
+    font-size: 0.78125rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+
+    &::before,
+    &::after {
+      content: "";
+      flex: none;
+      width: 26px;
+      height: 2px;
+      background: var(--gold);
+    }
+  }
+
+  .dot-label {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    color: var(--label);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+
+    &::before {
+      content: "";
+      flex: none;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--gold);
+      box-shadow: 0 0 12px 2px rgb(228 205 143 / 0.7);
+    }
+  }
+
+  .photo-frame {
+    border-radius: 14px;
+    box-shadow:
+      0 0 0 1px rgb(190 230 200 / 0.3),
+      0 0 46px rgb(90 200 140 / 0.26);
+  }
+
+  .logo-glow {
+    border-radius: 12px;
+    background: #faf3df;
+    box-shadow:
+      0 0 0 1px rgb(228 205 143 / 0.4),
+      0 0 70px rgb(90 200 140 / 0.35);
+  }
+
+  [data-reveal] {
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+
+  [data-reveal="waiting"] {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  /* Text written by staff in the content editor. */
+  .prose-text {
+    overflow-wrap: break-word;
+    line-height: 1.7;
+
+    & > * + * {
+      margin-top: 1.1em;
+    }
+
+    & h2 {
+      margin-top: 1.8em;
+      font-size: 1.375rem;
+    }
+
+    & h3 {
+      margin-top: 1.6em;
+      font-size: 1.1875rem;
+    }
+
+    & a {
+      color: var(--strong);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    & ul,
+    & ol {
+      padding-left: 1.5rem;
+    }
+
+    & ul {
+      list-style: disc;
+    }
+
+    & ol {
+      list-style: decimal;
+    }
+
+    & blockquote {
+      border-left: 3px solid var(--gold);
+      padding-left: 1rem;
+      font-weight: 500;
+    }
+
+    & table {
+      display: block;
+      overflow-x: auto;
+    }
+
+    & th,
+    & td {
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+    }
+  }
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes drift {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  30% {
+    transform: translate(5cqw, 17cqh) rotate(70deg) rotateY(50deg);
+  }
+
+  55% {
+    transform: translate(-2cqw, 32cqh) rotate(130deg) rotateY(-35deg);
+  }
+
+  80% {
+    opacity: 1;
+    transform: translate(4cqw, 47cqh) rotate(215deg) rotateY(40deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(1cqw, 58cqh) rotate(270deg);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  [data-reveal="waiting"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Staff records and lists on A4. */
+@page {
+  size: A4;
+  margin: 16mm;
+}
+
+@media print {
+  .no-print,
+  [data-sonner-toaster],
+  [data-slot="sidebar"],
+  [data-slot="dialog-overlay"],
+  [data-slot="dialog-close"] {
+    display: none !important;
+  }
+
+  body:has([data-staff]) {
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+  }
+
+  /* With a record open, print the record and not the list behind it. */
+  body:has([data-print-only]) > :not(:has([data-print-only])):not([data-print-only]) {
+    display: none !important;
+  }
+
+  [data-print-only] {
+    position: static !important;
+    transform: none !important;
+    max-width: none !important;
+    max-height: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  tr,
+  dl > div {
+    break-inside: avoid;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+}
+
+@keyframes progress {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(300%);
+  }
+}

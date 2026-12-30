@@ -1,0 +1,143 @@
+{
+  "programs": [
+    {
+      "slug": "peoples-embassy",
+      "title": "The People's Embassy",
+      "swahili_title": "Ubalozi wa Watu",
+      "summary": "A welcoming space where people represent their own cultures, in their own words.",
+      "body": "Embassies usually speak for governments. The People's Embassy asks what happens when people speak for themselves.\n\nThe idea is a recurring gathering where participants share languages, customs and perspectives with one another as equals. Nobody is asked to represent a whole country or community.",
+      "is_featured": true
+    },
+    {
+      "slug": "human-library",
+      "title": "Human Library",
+      "swahili_title": "Maktaba Hai",
+      "summary": "Conversations in place of books: sit down with someone and listen to the story they choose to tell.",
+      "body": "In a human library, the books are people. Each person offers a story or an experience they are willing to discuss, and a small group listens and asks questions.\n\nStorytellers decide what they share, and may stop at any time.",
+      "is_featured": true
+    },
+    {
+      "slug": "one-object-a-thousand-stories",
+      "title": "One Object, a Thousand Stories",
+      "swahili_title": null,
+      "summary": "Bring an everyday object and discover how much history, memory and meaning it carries.",
+      "body": "A cup, a cloth, a photograph, a tool. Participants each bring an object that matters to them and explain why.\n\nWith the owner's permission, some of these stories may later find a place in the Pamoja Digital Cultural Archive.",
+      "is_featured": true
+    },
+    {
+      "slug": "diplomatic-table",
+      "title": "Diplomatic Table",
+      "swahili_title": "Meza ya Diplomasia",
+      "summary": "Food, conversation and open dialogue around a shared table.",
+      "body": "Sharing a meal is one of the oldest forms of diplomacy. The Diplomatic Table brings people together over food to talk about culture, language and the questions that connect us.\n\nIngredients and dietary information should be available at every table.",
+      "is_featured": true
+    },
+    {
+      "slug": "diplomacy-without-words",
+      "title": "Diplomacy Without Words",
+      "swahili_title": null,
+      "summary": "Music, dance, image and gesture as ways of understanding one another beyond language.",
+      "body": "Not every exchange needs a common language. This program explores how movement, music, visual art and gesture carry meaning between people.",
+      "is_featured": false
+    },
+    {
+      "slug": "diplomacy-before-the-united-nations",
+      "title": "Diplomacy Before the United Nations",
+      "swahili_title": null,
+      "summary": "Exploring African and Indigenous traditions of negotiation, alliance and peacemaking.",
+      "body": "Diplomacy did not begin with modern institutions. This program invites participants to study and discuss how African and Indigenous societies have negotiated, built alliances and resolved conflict.\n\nKnowledge that belongs to a community is shared only on that community's terms.",
+      "is_featured": false
+    },
+    {
+      "slug": "sauti-za-dunia",
+      "title": "Sauti za Dunia",
+      "swahili_title": null,
+      "summary": "Voices of the world: a space for spoken word, song, language and listening.",
+      "body": "Sauti za Dunia means voices of the world. It is a space for people to be heard in the languages they choose, through poetry, song, storytelling and conversation, with translation where possible.",
+      "is_featured": false
+    },
+    {
+      "slug": "classrooms-without-borders",
+      "title": "Classrooms Without Borders",
+      "swahili_title": null,
+      "summary": "Learning exchanges between students in different places.",
+      "body": "Classrooms Without Borders is intended to connect learners in different places so they can learn with and from each other. Exchanges depend on agreement with each participating school or group.",
+      "is_featured": false
+    },
+    {
+      "slug": "cultural-ambassador-program",
+      "title": "Cultural Ambassador Program",
+      "swahili_title": null,
+      "summary": "Students develop the skills to host dialogue and share culture with care.",
+      "body": "Cultural ambassadors are students who want to welcome others, guide conversations and help run the club's activities. The program focuses on listening, facilitation and respectful representation.",
+      "is_featured": false
+    },
+    {
+      "slug": "cultural-exchange-partners",
+      "title": "Cultural Exchange Partners",
+      "swahili_title": null,
+      "summary": "Pairs who meet to trade languages, traditions and points of view.",
+      "body": "Two people, two sets of experiences, one ongoing conversation. Exchange partners meet to practise languages, compare traditions and learn from each other at their own pace.",
+      "is_featured": false
+    },
+    {
+      "slug": "annual-festival-and-peoples-diplomacy-summit",
+      "title": "Annual Festival and People's Diplomacy Summit",
+      "swahili_title": null,
+      "summary": "A proposed yearly gathering of arts, languages, ideas and dialogue.",
+      "body": "The festival and summit are proposed as the moment each year when the club's programs come together: performance, food, language and open discussion.\n\nDates will appear on the events page once they are confirmed.",
+      "is_featured": false
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "kind": "page",
+      "title": "About the club",
+      "summary": "A proposed student-led initiative for language, cultural exchange and people-to-people diplomacy.",
+      "body": "Swahili Diplomacy Club is a proposed, student-led initiative for students at the University of Oregon and the communities around them. It starts from a simple belief: diplomacy is not only the work of governments. It also happens when people share a language, a meal, a story or a disagreement, and listen.\n\nSwahili is our starting point because it has long connected people across communities and borders. It is not an entry requirement. **You do not need to speak any Swahili to take part.**\n\n## What pamoja means\n\nPamoja means together in Swahili. PAMOJA is the shared name of our digital cultural archive and our student journal, and the framework that guides what we do.\n\n## Our status\n\nThe club is proposed and student-led. It does not speak for the University of Oregon, and nothing on this website should be read as university approval or endorsement."
+    },
+    {
+      "slug": "privacy",
+      "kind": "policy",
+      "title": "Privacy",
+      "summary": "What information we collect, why, and the choices you have.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## What you can do without an account\n\nYou can read everything on this website without signing in. Only the student team that runs the site has accounts.\n\n## What we collect\n\nWe collect only what you choose to send us, and only what we need to reply or to review a contribution. Please do not send identity documents, health information or other sensitive details.\n\n## How we use it\n\nWe use your information to answer you, to organise the activity you asked about, or to review your submission. We do not sell it, and we do not publish a directory of members.\n\n## Your choices\n\nYou may ask to see, correct or delete information you have sent us. The contact page explains how to reach the team."
+    },
+    {
+      "slug": "accessibility",
+      "kind": "policy",
+      "title": "Accessibility",
+      "summary": "Our aim for this website and our events, and how to tell us about a barrier.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## Our aim\n\nWe want everyone to be able to use this website and take part in our events. We are working towards the Web Content Accessibility Guidelines (WCAG) 2.2, level AA.\n\n## Events\n\nEach event page names an accessibility contact. Please get in touch as early as you can so there is time to make arrangements.\n\n## Tell us about a problem\n\nIf something on this website does not work for you, tell us which page you were on and what happened. You do not need to describe a disability."
+    },
+    {
+      "slug": "cultural-permissions",
+      "kind": "policy",
+      "title": "Cultural permissions",
+      "summary": "How we treat knowledge, stories and images that belong to people and communities.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## Permission comes first\n\nWe publish cultural material only with permission. Agreeing to be recorded is not the same as agreeing to be published, reused or translated, so we ask about each separately.\n\n## Collective knowledge\n\nSome knowledge belongs to a community and not to one person. One person ticking a box cannot authorise sharing it.\n\n## What we do not collect\n\nWe do not collect restricted or sacred community material. If you are unsure, please ask before sending anything.\n\n## Names and places\n\nContributors may use a pseudonym. We avoid publishing precise locations of sensitive places."
+    },
+    {
+      "slug": "corrections",
+      "kind": "policy",
+      "title": "Corrections",
+      "summary": "How to report a mistake and what we do about it.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## Reporting a mistake\n\nTell us the page, what is wrong and, if you can, a source for the correct information.\n\n## What happens next\n\nThe team reviews every report. Small errors are fixed directly. When a correction changes the meaning of something we published, we add a notice saying what changed and when."
+    },
+    {
+      "slug": "publication-ethics",
+      "kind": "policy",
+      "title": "Publication ethics",
+      "summary": "The standards we expect from authors, editors and reviewers.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## Authors\n\nWork must be original, credit its sources and respect the people it describes. Authors must have the right to publish every image and quotation they include.\n\n## Editors and reviewers\n\nEditors and reviewers treat submissions as confidential and declare conflicts of interest. The journal is a student publication with editorial review.\n\n## Fees\n\nThere is no fee to submit or to publish."
+    },
+    {
+      "slug": "takedown",
+      "kind": "policy",
+      "title": "Takedown requests",
+      "summary": "How to ask us to remove something from this website.",
+      "body": "> Draft policy. The club has not yet adopted this text.\n\n## Who can ask\n\nAnyone who appears in, contributed to or has rights in something on this website can ask us to remove it. So can a community whose knowledge has been shared without permission.\n\n## How to ask\n\nSend us the address of the page and the reason for your request. You do not need to prove legal ownership to start a conversation.\n\n## While we review\n\nWhere a request raises a serious concern, we aim to hide the material while we look into it."
+    }
+  ]
+}

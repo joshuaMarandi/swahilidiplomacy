@@ -4,15 +4,21 @@ import { BaobabScene } from "@/components/baobab/baobab-scene";
 import { EventList } from "@/components/site/event-list";
 import { ProgramList } from "@/components/site/program-list";
 import { EmptyState, Band, Section } from "@/components/site/section";
+import { StructuredData } from "@/components/site/structured-data";
 import { Button } from "@/components/ui/button";
 import { getBaobabStories } from "@/lib/archive";
 import { getEvents, getPrograms } from "@/lib/content";
 import { splitEvents } from "@/lib/events";
 import { collections, pageMetadata, pillars, site } from "@/lib/site";
+import { clubData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  ...pageMetadata(site.name, site.description, "/"),
-  title: { absolute: `${site.name}: Connecting cultures. Building bridges.` },
+  ...pageMetadata(
+    site.name,
+    "A proposed, student-led club for Swahili language, cultural exchange and people-to-people diplomacy. Everyone is welcome, and you do not need to speak Swahili.",
+    "/",
+  ),
+  title: { absolute: `${site.name}: Swahili language and cultural exchange` },
 };
 
 export default async function HomePage() {
@@ -23,6 +29,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <StructuredData data={clubData()} />
       <section aria-labelledby="hero-title" className="hero grid lg:min-h-[calc(100svh-var(--header-height)+4rem)]">
         <div className="site-width grid gap-8 py-8 lg:grid-cols-[5fr_7fr] lg:gap-8 lg:pb-21 lg:pt-5">
           <div className="relative z-10 lg:self-center lg:pb-[20svh]">

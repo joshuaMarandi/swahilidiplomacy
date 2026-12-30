@@ -48,3 +48,6 @@ supabase/.branches/
 # large or temporary files kept on one computer
 /lion.glb
 /screenshots-chase/
+
+# Cloudflare exports show the server's address
+*.org.csv

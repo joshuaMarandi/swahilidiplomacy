@@ -11,7 +11,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]);
   const paths = [
     ...primaryNav.map(({ href }) => href),
-    "/archive/exhibitions",
+    ...(exhibitions.length > 0 ? ["/archive/exhibitions"] : []),
     "/archive/contribute",
     ...records.map(({ slug }) => `/archive/${slug}`),
     ...exhibitions.map(({ slug }) => `/archive/exhibitions/${slug}`),

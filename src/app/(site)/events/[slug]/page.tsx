@@ -1,8 +1,10 @@
 import { notFound } from "next/navigation";
+import { StructuredData } from "@/components/site/structured-data";
 import { EventView } from "@/components/views/event-view";
 import { getEvents } from "@/lib/content";
 import { formatEventTime } from "@/lib/events";
 import { pageMetadata } from "@/lib/site";
+import { eventData } from "@/lib/structured-data";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -21,5 +23,11 @@ export async function generateMetadata(props: Props) {
 }
 
 export default async function EventPage(props: Props) {
-  return <EventView event={await getEvent(props)} />;
+  const event = await getEvent(props);
+  return (
+    <>
+      <StructuredData data={eventData(event)} />
+      <EventView event={event} />
+    </>
+  );
 }

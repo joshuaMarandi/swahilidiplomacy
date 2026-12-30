@@ -54,12 +54,21 @@ export const framework = [
   { title: "Arts and cultural exchange", text: "Music, food, movement and making as ways to meet." },
 ];
 
+/** The picture shown when someone shares a link. */
+const shareImage = {
+  url: "/share.jpg",
+  width: 1200,
+  height: 630,
+  alt: "A lion chasing antelopes past a baobab tree whose leaves form the shape of Africa",
+};
+
 /** Page metadata with its canonical address. */
 export function pageMetadata(title: string, description: string, path: string): Metadata {
   return {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, siteName: site.name, type: "website", locale: "en_US" },
+    openGraph: { title, description, url: path, siteName: site.name, type: "website", locale: "en_US", images: [shareImage] },
+    twitter: { card: "summary_large_image" },
   };
 }

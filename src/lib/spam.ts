@@ -11,7 +11,9 @@ export type SpamCheck = "ok" | "robot" | "too_many";
 export async function checkSpam(form: FormData, email: string): Promise<SpamCheck> {
   // People never see this field. Programs that fill in everything do.
   if (form.get("website")) return "robot";
-  const ip = (await headers()).get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  // Cloudflare names the real visitor. The other header can be made up by the sender.
+  const sent = await headers();
+  const ip = sent.get("cf-connecting-ip") || sent.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
   const supabase = serviceClient();
   for (const [key, max, period] of [
     [`ip:${ip}`, 6, "1 hour"],

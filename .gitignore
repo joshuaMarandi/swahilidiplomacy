@@ -44,3 +44,7 @@ next-env.d.ts
 # supabase
 supabase/.temp/
 supabase/.branches/
+
+# large or temporary files kept on one computer
+/lion.glb
+/screenshots-chase/

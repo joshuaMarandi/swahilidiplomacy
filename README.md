@@ -49,6 +49,17 @@ app, and invites everyone else under Administration > Users.
 Public pages are built from the database, so the build needs the same settings
 as the running site.
 
+## Put it live
+
+1. In CloudPanel, make a Node.js 22 site and note its user and port.
+2. On the server, once: `bash setup.sh SITE-USER PORT` (from `deploy/`).
+3. Fill in `swahilidiplomacy/.env` in the site user's home folder. Settings and
+   keys live only there, never on GitHub.
+4. For the first version and every new one: `bash update.sh`. It fetches `main`,
+   builds it with limited memory, and goes back if the new version fails.
+
+After changing `.env`, run `bash update.sh` again: some settings are built in.
+
 ## Who can do what
 
 | Role | Programs, events | People, partners, pages, site settings | Archive | Messages | Users, audit log |

@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   // Cache Components stays off on purpose: with it, an unknown program or event
   // address answers 200 instead of 404. Public pages are regenerated on a timer.
   poweredByHeader: false,
+  // deploy/update.sh packs the site into one small folder.
+  output: process.env.STANDALONE ? "standalone" : undefined,
   experimental: { serverActions: { bodySizeLimit: "4mb" } },
   serverExternalPackages: ["sharp"],
   images: {

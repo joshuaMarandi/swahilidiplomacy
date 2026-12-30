@@ -35,7 +35,7 @@ export default async function HomePage() {
                 {site.description}
               </span>
             </h1>
-            <div className="fade-up mt-6 flex flex-wrap gap-3 [animation-delay:.36s] lg:mt-8">
+            <div className="fade-up mt-6 flex gap-3 [animation-delay:.36s] max-sm:gap-2 max-sm:*:flex-auto max-sm:*:px-2 max-sm:*:text-[clamp(.75rem,3.6vw,.9375rem)] max-sm:*:tracking-normal lg:mt-8">
               <Button asChild>
                 <Link href="/programs">Explore our programs</Link>
               </Button>
